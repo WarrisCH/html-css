@@ -1,0 +1,31 @@
+/* Custom styles for Bootstrap 4 project */
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Give the jumbotron a subtle gradient */
+#hero {
+    background: linear-gradient(135deg, #007bff 0%, #6610f2 100%);
+    color: #ffffff;
+}
+
+/* Section headings */
+section h2 {
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+/* Cards styling */
+.card {
+    border-radius: 0.5rem;
+}
+
+.card img {
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+}
+
+footer {
+    color: #ccc;
+}

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap 4 Project</title>
+
+    <!-- Bootstrap 4 CSS (CDN) -->
+    <link rel="stylesheet"
+          href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="#">My Bootstrap Site</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse"
+                data-target="#navbarNav" aria-controls="navbarNav"
+                aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item active">
+                    <a class="nav-link" href="#hero">Home <span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#features">Features</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#gallery">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero / Jumbotron Section -->
+    <header id="hero" class="jumbotron jumbotron-fluid mb-0">
+        <div class="container text-center">
+            <h1 class="display-4">Welcome to My Bootstrap 4 Project</h1>
+            <p class="lead">
+                This is a simple responsive website built with Bootstrap 4.
+            </p>
+            <a href="#features" class="btn btn-primary btn-lg">Explore Features</a>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Features</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Responsive Layout</h5>
+                            <p class="card-text">
+                                This site adjusts to different screen sizes using the Bootstrap grid system.
+                            </p>
+                        </div>
+                        <div class="card-footer text-center">
+                            <small class="text-muted">Built with Bootstrap 4</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Clean Design</h5>
+                            <p class="card-text">
+                                Simple, clean, and easy-to-read design using Bootstrap components.
+                            </p>
+                        </div>
+                        <div class="card-footer text-center">
+                            <small class="text-muted">Customizable content</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Easy to Extend</h5>
+                            <p class="card-text">
+                                You can easily add more sections, components, and pages as needed.
+                            </p>
+                        </div>
+                        <div class="card-footer text-center">
+                            <small class="text-muted">Great for assignments</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Gallery</h2>
+            <div class="row">
+                <div class="col-sm-6 col-md-3 mb-4">
+                    <div class="card shadow-sm">
+                        <img src="https://via.placeholder.com/300x200"
+                             class="card-img-top" alt="Sample image 1">
+                        <div class="card-body">
+                            <p class="card-text text-center">Sample Image 1</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-md-3 mb-4">
+                    <div class="card shadow-sm">
+                        <img src="https://via.placeholder.com/300x200"
+                             class="card-img-top" alt="Sample image 2">
+                        <div class="card-body">
+                            <p class="card-text text-center">Sample Image 2</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-md-3 mb-4">
+                    <div class="card shadow-sm">
+                        <img src="https://via.placeholder.com/300x200"
+                             class="card-img-top" alt="Sample image 3">
+                        <div class="card-body">
+                            <p class="card-text text-center">Sample Image 3</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-md-3 mb-4">
+                    <div class="card shadow-sm">
+                        <img src="https://via.placeholder.com/300x200"
+                             class="card-img-top" alt="Sample image 4">
+                        <div class="card-body">
+                            <p class="card-text text-center">Sample Image 4</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Contact</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form>
+                        <div class="form-group">
+                            <label for="nameInput">Name</label>
+                            <input type="text" class="form-control" id="nameInput" placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="emailInput">Email</label>
+                            <input type="email" class="form-control" id="emailInput" placeholder="Enter your email">
+                        </div>
+                        <div class="form-group">
+                            <label for="messageInput">Message</label>
+                            <textarea class="form-control" id="messageInput" rows="4"
+                                      placeholder="Enter your message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-3 bg-dark">
+        <div class="container text-center">
+            <small class="text-muted">
+                &copy; 2025 My Bootstrap 4 Project. All rights reserved.
+            </small>
+        </div>
+    </footer>
+
+    <!-- jQuery, Popper.js, and Bootstrap 4 JS (CDN) -->
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
